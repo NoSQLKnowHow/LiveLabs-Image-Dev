@@ -1,6 +1,6 @@
 """Prepare the Agent Memory workshop notebook and connect to Oracle.
 
-Run with ``%run -i notebooks/agent_memory/preparation.py`` so configuration,
+Run with ``%run -i notebooks/agent_memory/assets/preparation.py`` so configuration,
 helpers, and the database connection remain available to later cells.
 """
 

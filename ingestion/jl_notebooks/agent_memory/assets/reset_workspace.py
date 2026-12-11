@@ -1,6 +1,6 @@
 """Optionally clear this workshop run’s CITY_* tables.
 
-Run explicitly from the notebook only when a clean reset is needed.
+Run with ``%run -i notebooks/agent_memory/assets/reset_workspace.py`` only when a clean reset is needed.
 """
 
 # Optional: wipe all CITY_* tables for a clean slate.
