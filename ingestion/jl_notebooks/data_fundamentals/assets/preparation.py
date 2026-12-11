@@ -1,6 +1,6 @@
 """Configure the Data Fundamentals notebook and check lab readiness.
 
-Run from the notebook with ``%run -i notebooks/data_fundamentals/preparation.py`` so
+Run from the notebook with ``%run -i notebooks/data_fundamentals/assets/preparation.py`` so
 the variables, helpers, and database connection remain available to later cells.
 """
 

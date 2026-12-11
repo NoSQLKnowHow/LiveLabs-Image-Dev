@@ -1,6 +1,6 @@
 """Prepare the RAG to Agents notebook and display its readiness results.
 
-Run with ``%run -i notebooks/rag_to_agents/preparation.py`` so the
+Run with ``%run -i notebooks/rag_to_agents/assets/preparation.py`` so the
 configuration, helpers, and database connection remain available to later cells.
 """
 
